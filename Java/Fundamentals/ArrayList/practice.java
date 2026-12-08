@@ -36,7 +36,7 @@ import java.util.ArrayList;
 
 //         for(int i=0;i<num;i++){
 //             int val = sc.nextInt();
-//             number.get(val);
+//             number.add(val);
 //         }
 
 //         int max = 0;
@@ -225,39 +225,31 @@ import java.util.ArrayList;
 //         sc.close();
 //     }
 // }
-
-//MOVE ZEROES TO THE END OF ARRAY
+// import java.util.*;
 
 // public class practice {
-
 //     public static void main(String[] args) {
-
 //         Scanner sc = new Scanner(System.in);
-
 //         int n = sc.nextInt();
-
 //         ArrayList<Integer> number = new ArrayList<>();
-
-//         for(int i = 0; i < n; i++){
+//         for (int i = 0; i < n; i++) {
 //             number.add(sc.nextInt());
 //         }
 
 //         int slow = 0;
-
-//         for(int fast = 0; fast < number.size(); fast++){
-
-//             if(number.get(fast) != 0){
-
+//         for (int fast = 0; fast < number.size(); fast++) {
+//             if (number.get(fast) != 0) {
 //                 int temp = number.get(fast);
 //                 number.set(fast, number.get(slow));
 //                 number.set(slow, temp);
-
 //                 slow++;
 //             }
 //         }
 
-//         System.out.println(number);
-
+//         for (int x : number) {
+//             System.out.print(x + " ");
+//         }
+//         System.out.println();
 //         sc.close();
 //     }
 // }
@@ -287,12 +279,14 @@ import java.util.ArrayList;
 //                 ct_even++;
 //             }
 //         }
+//     }
+// }
 
 //         system.out.println(ct_even);
 //     }
 // }
 
-
+//Reverse an arraylist
 // import java.util.Arrays;
 // import java.util.Scanner;
 
@@ -350,12 +344,13 @@ import java.util.ArrayList;
 //         }
 //     }
 // }
+
+//Second largest in an arraylist
 // import java.util.*;
 
 // public class practice {
 //     public static void main(String[] args) {
 //         Scanner sc = new Scanner(System.in);
-
 //         ArrayList<Integer> list = new ArrayList<>();
 //         int size = sc.nextInt();
 //         for (int i = 0; i < size; i++) {
@@ -364,60 +359,73 @@ import java.util.ArrayList;
 
 //         int largest = Integer.MIN_VALUE;
 //         int second = Integer.MIN_VALUE;
-//         boolean found = false;
 
 //         for (int x : list) {
 //             if (x > largest) {
-//                 second = largest;     // der alte Größte wird zum Zweitgrößten
+//                 second = largest;
 //                 largest = x;
 //             } else if (x > second && x < largest) {
-//                 second = x;           // gleiche Werte werden ausgeschlossen
+//                 second = x;
 //             }
 //         }
 
-//         // second gültig? (mindestens zwei verschiedene Werte nötig)
-//         for (int x : list) {
-//             if (x < largest) { found = true; break; }
-//         }
-
-//         if (found) {
-//             System.out.println("Second Largest : " + second);
-//         } else {
-//             System.out.println("No second largest");
-//         }
+//         System.out.println(second == Integer.MIN_VALUE ? -1 : second);
+//         sc.close();
 //     }
 // }
-
-//Rotate array by k positions
 
 // import java.util.*;
 
 // public class practice {
 //     public static void main(String[] args) {
 //         Scanner sc = new Scanner(System.in);
-
-//         ArrayList<Integer> list = new ArrayList<>();
 //         int size = sc.nextInt();
+//         HashSet<Integer> set = new HashSet<>();
 //         for (int i = 0; i < size; i++) {
-//             list.add(sc.nextInt());
+//             set.add(sc.nextInt());           // duplicates are dropped automatically
 //         }
 
-//         int k = sc.nextInt();
-//         if (size > 0) {
-//             k = k % size;                          // handles k >= size
+//         if (set.size() < 2) {
+//             System.out.println(-1);          // no second largest
+//         } else {
+//             int largest = Collections.max(set);
+//             set.remove(largest);             // take the largest out
+//             int second = Collections.max(set);
+//             System.out.println(second);
 //         }
-
-//         ArrayList<Integer> rotated = new ArrayList<>();
-//         for (int i = k; i < size; i++) {           // from index k to the end
-//             rotated.add(list.get(i));
-//         }
-//         for (int i = 0; i < k; i++) {              // then the first k elements
-//             rotated.add(list.get(i));
-//         }
-
-//         for (int x : rotated) {
-//             System.out.print(x + " ");
-//         }
+//         sc.close();
 //     }
 // }
+
+//Rotate array by k positions towards left
+
+import java.util.*;
+public class practice {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        ArrayList<Integer> list = new ArrayList<>();
+        int size = sc.nextInt();
+        for (int i = 0; i < size; i++) {
+            list.add(sc.nextInt());
+        }
+
+        int k = sc.nextInt();
+        if (size > 0) {
+            k = k % size;                          // handles k >= size
+        }
+
+        ArrayList<Integer> rotated = new ArrayList<>();
+        for (int i = k; i < size; i++) {           // from index k to the end
+            rotated.add(list.get(i));
+        }
+        for (int i = 0; i < k; i++) {              // then the first k elements
+            rotated.add(list.get(i));
+        }
+
+        for (int x : rotated) {
+            System.out.print(x + " ");
+        }
+    }
+}
 
