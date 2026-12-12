@@ -46,7 +46,21 @@ floor(value)	Returns the largest element less than or equal to the value
 pollFirst()	    Removes and returns the smallest element
 pollLast()	    Removes and returns the largest element
 size()	        Returns the number of elements
-
+headSet(toValue)	Returns a view of the elements strictly less than toValue
+headSet(toValue, inclusive)	Same as above, but includes toValue if inclusive is true
+tailSet(fromValue)	Returns a view of the elements greater than or equal to fromValue
+tailSet(fromValue, inclusive)	Same as above, but excludes fromValue if inclusive is false
+subSet(from, to)	Returns a view of the elements in the range [from, to)
+subSet(from, fromIncl, to, toIncl)	Returns a range view where you choose whether each end is included
+descendingSet()	Returns a reverse-order view of the set
+descendingIterator()	Returns an iterator from the largest element to the smallest
+iterator()	Returns an iterator in ascending order
+isEmpty()	Checks whether the set has no elements
+clear()	Removes all elements
+addAll(collection)	Adds every element of a collection (union)
+retainAll(collection)	Keeps only the elements also in the collection (intersection)
+removeAll(collection)	Removes every element found in the collection (difference)
+comparator()	Returns the comparator used for ordering, or null for natural ordering
 
 import java.util.TreeSet;
 

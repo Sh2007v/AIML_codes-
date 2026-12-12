@@ -40,3 +40,74 @@
 
 
 
+#Car
+# class Car :
+#     def __init__(self,brand,color):
+#         self.brand = brand
+#         self.color = color
+
+#     def display(self):
+#         print(self.brand)
+#         print(self.color)
+
+# c1 = Car("Tata","Black")
+# c1.display()
+
+#Rectangle
+
+# class Rectangle:
+#     def __init__(self,length,breadth):
+#         self.length = length
+#         self.breadth = breadth
+
+#     def displayArea(self):
+#         print(self.length*self.breadth)
+
+# r1 = Rectangle(10,20)
+# r1.displayArea()
+
+#Employee Salary
+
+# class Employee:
+    
+#     def __init__(self,name,salary):
+#         self.name = name
+#         self.salary = salary
+
+#     def displayDetails(self):
+#         print(self.name)
+#         print(self.salary)
+
+# name = input("Enter the name : ")
+# salary = float(input("Enter the salary : "))
+
+# e1 = Employee(name,salary)
+# e1.displayDetails()
+
+#Book System
+
+# class Book:
+#     def __init__(self,title,author):
+#         self.title = title
+#         self.author = author
+
+#     def display_info(self):
+#         print(self.title)
+#         print(self.author)
+
+#     def borrow(self):
+#         print("Book has been borrowed")
+#     def return_borrow(self):
+#         print("Book has been returned")
+
+# title = input("Enter the title of Book : ")
+# author = input("Enter the name of the author : ")
+
+# b = Book(title,author)
+
+
+# b.display_info()
+# b.borrow()
+# b.return_borrow()
+
+

@@ -1,1 +1,584 @@
+🎯 Your 8-Day End-Term Strategy
 
+Your priority is:
+
+1️⃣ Java > 2️⃣ DBMS > 3️⃣ DSA > 4️⃣ Data Engineering
+
+You want to study 3 subjects every day, so we'll use:
+
+🔥 Java + 🟡 DBMS + 🔵 DSA/Data Engineering
+
+Java and DBMS will appear every day.
+DSA and Data Engineering will alternate, with a little extra Data Engineering near the end.
+
+📅 September 5–11 Plan
+Date	🔥 Java	🟡 DBMS	🔵 3rd Subject
+Sep 5	Collections + HashMap/TreeMap	SQL + Keys + Constraints	DSA
+Sep 6	Exceptions + File Handling + Serialization	Joins + Functions	Data Engineering
+Sep 7	OOP Full Revision	Normalization + ER Model	DSA
+Sep 8	Strings + StringBuilder + Arrays	Subqueries + GROUP BY/HAVING	Data Engineering
+Sep 9	Java Fundamentals + Static + Wrapper Classes	Transactions + Indexing	DSA
+Sep 10	Full Java Revision — Part 1	DBMS Full Revision — Part 1	Data Engineering
+Sep 11	🔥 Java Final Revision	🟡 DBMS Final Revision	DSA — Light
+Sep 12	📝 JAVA END TERM	—	—
+🔥 JAVA — Your Main Battle
+
+You have the largest Java syllabus, so Java gets roughly 50% of your study time.
+
+Sep 5 — Collections
+
+You are currently here, so finish:
+
+Collection Framework
+↓
+ArrayList
+↓
+LinkedList
+↓
+HashSet
+↓
+TreeSet
+↓
+HashMap
+↓
+TreeMap
+↓
+Iterators    Not done
+↓
+Comparators   Not done
+↓
+Sorting    Not done
+
+You already have a good amount of practice with:
+
+ArrayList
+LinkedList
+HashSet
+HashMap
+
+So don't spend excessive time rereading them.
+
+Focus on questions + code.
+
+Sep 6 — Exception Handling + File Handling
+
+🔥 Very important because these are still relatively fresh/unfinished for you.
+
+Exception hierarchy
+try
+catch
+finally
+throw
+throws
+Custom exceptions
+
+File handling 
+Streams
+Serialization 
+Deserialization (not done)
+
+Write actual programs.
+
+Especially:
+
+try {
+    // risky code
+}
+catch(Exception e) {
+    // handling
+}
+finally {
+    // cleanup
+}
+
+and:
+
+FileOutputStream
+FileInputStream
+FileWriter
+FileReader
+BufferedReader
+BufferedWriter
+ObjectOutputStream
+ObjectInputStream
+
+
+Sep 7 — OOP Full Revision
+
+This should be a high-priority revision day.
+
+Classes & Objects
+↓
+Constructors
+↓
+this
+↓
+Static
+↓
+Inheritance
+↓
+Polymorphism
+↓
+Abstraction
+↓
+Interfaces
+
+For each one:
+
+Definition → Syntax → 1 example → 2 questions
+
+Don't spend 30 minutes reading definitions.
+
+Sep 8 — Strings + Arrays
+
+Revise:
+
+String
+String methods
+StringBuilder
+==
+equals()
+compareTo()
+1D arrays
+2D arrays
+3D arrays
+
+Also solve a few coding questions.
+
+Your HashMap/anagram problem fits nicely here too because it combines String + Collections.
+
+Sep 9 — Java Fundamentals
+
+Quick revision:
+
+JDK
+JRE
+JVM
+Data types
+Variables
+Operators
+Input/Output
+Comments
+if/else
+switch
+loops
+Methods
+Parameter passing
+Arrays
+Packages
+Access modifiers
+Wrapper classes
+Autoboxing / Unboxing
+Static members / blocks
+
+This is revision, not relearning.
+
+🔥 Sep 10 — Full Java Revision Part 1
+
+Now stop studying individual chapters.
+
+Take the entire syllabus and test yourself.
+
+For example:
+
+What is JVM?
+
+Answer without notes.
+
+Difference between == and .equals()?
+
+Answer.
+
+What is method overloading?
+
+Answer.
+
+What is runtime polymorphism?
+
+Answer.
+
+Difference between HashMap and TreeMap?
+
+Answer.
+
+What does getOrDefault() do?
+
+Answer.
+
+What is serialization?
+
+Answer.
+
+This is active recall.
+
+🚨 Sep 11 — FINAL JAVA DAY
+
+This is NOT the day to learn a huge new topic.
+
+Do:
+
+Morning
+
+🔥 Java important concepts
+
+Evening
+
+🔥 Java coding questions
+
+Night
+
+🔥 Java mistakes + definitions + differences
+
+Especially revise:
+
+ArrayList vs LinkedList
+HashSet vs TreeSet
+HashMap vs TreeMap
+throw vs throws
+final vs finally
+String vs StringBuilder
+== vs equals()
+JDK vs JRE vs JVM
+Overloading vs Overriding
+Abstract class vs Interface
+Checked vs Unchecked Exception
+
+These kinds of comparisons are excellent last-day revision material.
+
+🟡 DBMS — Second Priority
+
+DBMS gets a solid block every day.
+
+Don't try to study the entire DBMS syllabus in one day.
+
+Use this progression:
+
+Sep 5
+SQL
+DDL
+DML
+DQL
+Constraints
+Keys
+
+Sep 6
+Joins
+Aggregate Functions
+GROUP BY
+HAVING
+
+Sep 7
+ER Model
+Normalization
+1NF
+2NF
+3NF
+BCNF
+
+Sep 8
+Subqueries
+Nested queries
+Sep 9
+Transactions
+ACID
+Indexes
+Concurrency
+
+Sep 10
+
+Full DBMS revision
+
+Sep 11
+
+Final DBMS revision
+
+And for SQL, actually write queries, don't just read them.
+
+🔵 DSA — Third Priority
+
+With only one week, don't try to conquer all of DSA.
+
+Your objective is maintaining your problem-solving ability.
+
+DSA days
+
+Sep 5, 7, 9, 11
+
+Do approximately:
+
+15 min → concept revision
+45 min → 2–3 problems
+
+Prioritize what you've already been studying:
+
+Arrays
+Binary Search
+Two Pointer
+Sliding Window
+HashMap
+Sorting
+
+Don't suddenly jump into graphs, DP, trees, etc. unless they're specifically part of your exam syllabus.
+
+🟢 Data Engineering — Fourth Priority
+
+Because it's your 4th priority, don't let it steal Java/DBMS time.
+
+Data Engineering days:
+
+Sep 6, 8, 10
+
+Approximately:
+
+45–60 minutes
+
+Focus on revision and understanding, not extensive practice.
+
+⏰ Your Daily Timetable
+
+Based on the study window you've used before:
+
+🌅 Morning
+
+4:30 – 6:00
+
+🔥 JAVA
+
+This is your most important block.
+
+🏫 During university/travel
+
+Use small gaps for:
+
+🟡 DBMS revision
+
+Definitions, SQL syntax, normalization, keys, etc.
+
+🌙 Evening
+
+6:20 – 10:00
+
+Time	Subject
+6:20–7:35	🟡 DBMS
+7:35–7:45	Break
+7:45–8:45	🔵 DSA / 🟢 DE
+8:45–9:00	Break
+9:00–10:00	🔥 Java
+
+So your daily minimum becomes:
+
+🔥 Java        → 2.5 hours approximately
+🟡 DBMS        → 1–1.5 hours
+🔵 DSA/DE      → 1 hour
+
+That's enough. Don't chase 10–12 hour study days.
+
+🚨 One Rule for These 7 Days
+
+Mr. Virdi, this is important:
+
+❌ Don't do this:
+
+"I haven't completely mastered HashMap, so I'll spend the entire day on HashMap."
+
+You have a full syllabus exam.
+
+Instead:
+
+Complete → Revise → Test → Move on.
+
+Your Java preparation should look like:
+
+Learn
+  ↓
+Code
+  ↓
+Practice
+  ↓
+Recall
+  ↓
+Move on
+
+Not:
+
+Learn
+  ↓
+Learn again
+  ↓
+Watch another explanation
+  ↓
+Learn again
+  ↓
+Never finish syllabus 😭
+🧠 The Most Important Change From Tomorrow
+
+Every night, create this checklist:
+
+━━━━━━━━━━━━━━━━━━━━━━
+     SEPTEMBER 5
+━━━━━━━━━━━━━━━━━━━━━━
+
+🔥 JAVA
+[ ] Topic revised
+[ ] 3–5 programs solved
+[ ] Mistakes revised
+
+🟡 DBMS
+[ ] Theory revised
+[ ] SQL practiced
+
+🔵 DSA
+[ ] 2–3 problems solved
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+And at the end:
+
+Today's 3 subjects = ✅ ✅ ✅
+
+That's your victory for the day.
+
+🏆 Your Mission
+
+Forget that September 4 was wasted.
+
+Tomorrow morning, don't think:
+
+"Only 7 days left! 😰"
+
+Think:
+
+"I have 7 focused days. Let's finish this."
+
+Your strategy is now very simple:
+
+🔥 Every day — JAVA
+🟡 Every day — DBMS
+🔵 Alternate — DSA
+🟢 Alternate — Data Engineering
+
+And September 11 ends with revision, not panic.
+
+September 12 → Go write the End Term. 💪
+
+
+
+
+
+
+
+
+| Priority | Area                            | Importance | Target                          |
+| -------- | ------------------------------- | ---------: | ------------------------------- |
+| 🥇 **1** | **DSA & Problem Solving**       |      ⭐⭐⭐⭐⭐ | 150–200 quality problems        |
+| 🥈 **2** | **Core CS Theory**              |      ⭐⭐⭐⭐⭐ | DBMS + OS + CN + OOP            |
+| 🥉 **3** | **Strong Programming Language** |      ⭐⭐⭐⭐⭐ | Java at interview level and Python|
+| **4**    | **Projects**                    |       ⭐⭐⭐⭐ | 2–3 serious projects            |
+| **5**    | **Internship Experience**       |       ⭐⭐⭐⭐ | 1 good internship if possible   |
+| **6**    | **SQL / DBMS Practical Skills** |       ⭐⭐⭐⭐ | Strong SQL + DBMS concepts      |
+| **7**    | **Resume + LinkedIn + GitHub**  |        ⭐⭐⭐ | Professional and evidence-based |
+| **8**    | **Communication / Interviews**  |        ⭐⭐⭐ | Explain solutions clearly       |
+| **9**    | **Aptitude**                    |         ⭐⭐ | Enough for company tests        |
+| **10**   | **Hackathons**                  |         ⭐⭐ | Bonus, not mandatory            |
+| **11**   | **Certificates**                |          ⭐ | Only when genuinely useful      |
+
+
+
+
+
+// Everybody is against the rules, I have to win over them with rules, that is who I am, Shah Virdi !
+
+
+AIM_FRAMEWORKS_12/9/2026
+Understood, Mr. Virdi. DSA will be only in the morning. The evening will be exclusively for FEE, DBMS, SDE, OOP, and university revision.
+
+🌅 Morning — 4:30–6:30 AM: DSA ONLY
+Time	Activity
+4:30–4:40	Wake up + freshen up
+4:40–5:10	DSA concept
+5:10–5:30	Implement concept in Java
+5:30–6:15	Problems — LeetCode/GFG
+6:15–6:30	Review mistakes + notes
+
+No other subject during this block.
+
+🌆 Evening — 6:20–10:00 PM
+Monday
+6:20–7:20 → DBMS
+7:20–7:40 → Break
+7:40–8:40 → FEE
+8:40–9:00 → Break
+9:00–9:30 → OOP
+9:30–10:00 → University revision
+Tuesday
+6:20–7:20 → SDE
+7:20–7:40 → Break
+7:40–8:40 → FEE
+8:40–9:00 → Break
+9:00–9:30 → OOP
+9:30–10:00 → University revision
+Wednesday
+6:20–7:20 → DBMS
+7:20–7:40 → Break
+7:40–8:40 → SDE
+8:40–9:00 → Break
+9:00–9:30 → OOP
+9:30–10:00 → University revision
+Thursday
+6:20–7:20 → FEE
+7:20–7:40 → Break
+7:40–8:40 → DBMS
+8:40–9:00 → Break
+9:00–9:30 → OOP
+9:30–10:00 → University revision
+Friday
+6:20–7:20 → SDE
+7:20–7:40 → Break
+7:40–8:40 → FEE
+8:40–9:00 → Break
+9:00–9:30 → OOP
+9:30–10:00 → Weekly revision
+Saturday
+6:20–7:20 → DBMS
+7:20–7:40 → Break
+7:40–8:40 → SDE
+8:40–9:00 → Break
+9:00–10:00 → FEE / DBMS, whichever needs more attention
+Sunday
+
+Keep it lighter:
+
+6:20–7:20 → DBMS
+7:40–8:40 → SDE
+9:00–9:30 → OOP
+9:30–10:00 → Weekly planning/revision
+🎯 The basic structure
+
+Morning:
+🔥 DSA — 1h 50m every day
+
+Evening:
+🟠 DBMS
+🟡 FEE
+🟡 SDE
+🟢 OOP maintenance
+📚 University revision
+
+This is cleaner because DSA gets your freshest brain, and you don't have to mentally switch back to DSA after a long university day.
+
+LinkedList roadmap
+
+Stage 1 — Strengthen current methods
+Independently solve the update-and-remove problem and redo the search problem using contains(), size(), and isEmpty().
+
+
+Stage 2 — Additional built-in methods
+Practice remove(Object), offer(), peek(), poll(), push(), and pop() as appropriate for your syllabus.
+
+
+Stage 3 — Exam practice
+Solve mixed questions involving insertion, access, updating, deletion, searching, and output prediction.
+
+
+Stage 4 — Manual LinkedList
+Later, when you're ready, learn Node, head, next, and pointer traversal for DSA and placement interviews.

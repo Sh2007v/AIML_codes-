@@ -65,47 +65,40 @@
 // }
 
 //Invalid meeting checker
-// import java.util.*;
-
-// public class Practice {
-
-//     static boolean book(TreeSet<int[]> set, int[] m) {
-//         if (m[0] >= m[1]) {
-//             return false;                                  // invalid meeting
-//         }
-
-//         int[] prev = set.floor(m);                         // start <= m's start
-//         int[] next = set.ceiling(m);                       // start >= m's start
-
-//         if (prev != null && prev[1] > m[0]) {
-//             return false;                                  // previous ends after we start
-//         }
-//         if (next != null && next[0] < m[1]) {
-//             return false;                                  // next starts before we end
-//         }
-
-//         set.add(m);                                        // no clash: accept
-//         return true;
-//     }
-
-//     static void run(int[]... meetings) {
-//         TreeSet<int[]> set = new TreeSet<>((a, b) -> Integer.compare(a[0], b[0]));
-//         StringBuilder sb = new StringBuilder();
-//         for (int[] m : meetings) {
-//             sb.append(book(set, m) ? "accepted " : "rejected ");
-//         }
-//         System.out.println(sb.toString().trim());
-//     }
-
-//     public static void main(String[] args) {
-//         run(new int[]{1, 5}, new int[]{5, 8}, new int[]{4, 6});      // accepted accepted rejected
-//         run(new int[]{10, 20}, new int[]{1, 5});                     // accepted accepted
-//         run(new int[]{1, 10}, new int[]{3, 5});                      // accepted rejected
-//         run(new int[]{3, 5}, new int[]{1, 10});                      // accepted rejected
-//         run(new int[]{1, 5}, new int[]{1, 5});                       // accepted rejected
-//         run(new int[]{1, 3}, new int[]{5, 7}, new int[]{3, 5});      // accepted accepted accepted
-//         run(new int[]{1, 4}, new int[]{6, 9}, new int[]{3, 7});      // accepted accepted rejected
-//     }
-// }
+import java.util.*;
+public class Practice {
+    static boolean book(TreeSet<int[]> set, int[] m) {
+        if (m[0] >= m[1]) {
+            return false;                                  // invalid meeting
+        }
+        int[] prev = set.floor(m);                         // start <= m's start
+        int[] next = set.ceiling(m);                       // start >= m's start
+        if (prev != null && prev[1] > m[0]) {
+            return false;                                  // previous ends after we start
+        }
+        if (next != null && next[0] < m[1]) {
+            return false;                                  // next starts before we end
+        }
+        set.add(m);                                        // no clash: accept
+        return true;
+    }
+    static void run(int[]... meetings) {
+        TreeSet<int[]> set = new TreeSet<>((a, b) -> Integer.compare(a[0], b[0]));
+        StringBuilder sb = new StringBuilder();
+        for (int[] m : meetings) {
+            sb.append(book(set, m) ? "accepted " : "rejected ");
+        }
+        System.out.println(sb.toString().trim());
+    }
+    public static void main(String[] args) {
+        run(new int[]{1, 5}, new int[]{5, 8}, new int[]{4, 6});      // accepted accepted rejected
+        run(new int[]{10, 20}, new int[]{1, 5});                     // accepted accepted
+        run(new int[]{1, 10}, new int[]{3, 5});                      // accepted rejected
+        run(new int[]{3, 5}, new int[]{1, 10});                      // accepted rejected
+        run(new int[]{1, 5}, new int[]{1, 5});                       // accepted rejected
+        run(new int[]{1, 3}, new int[]{5, 7}, new int[]{3, 5});      // accepted accepted accepted
+        run(new int[]{1, 4}, new int[]{6, 9}, new int[]{3, 7});      // accepted accepted rejected
+    }
+}
 
 
