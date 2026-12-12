@@ -179,25 +179,25 @@
 // }
 
 ////Order of First Occurrence Index
-// import java.util.*;
+import java.util.*;
 
-// public class Practice {
+public class Practice {
 
-//     static void firstIndexes(int[] arr) {
-//         LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+    static void firstIndexes(int[] arr) {
+        LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
 
-//         for (int i = 0; i < arr.length; i++) {
-//             if (lhs.add(arr[i])) {                    // true = first appearance
-//                 System.out.println(arr[i] + "->" + i);
-//             }
-//         }
-//     }
+        for (int i = 0; i < arr.length; i++) {
+            if (lhs.add(arr[i])) {                    // true = first appearance
+                System.out.println(arr[i] + "->" + i);
+            }
+        }
+    }
 
-//     public static void main(String[] args) {
-//         firstIndexes(new int[]{7, 3, 7, 5, 3});   // 7->0, 3->1, 5->3
-//         firstIndexes(new int[]{2, 2});            // 2->0
-//     }
-// }
+    public static void main(String[] args) {
+        firstIndexes(new int[]{7, 3, 7, 5, 3});   // 7->0, 3->1, 5->3
+        firstIndexes(new int[]{2, 2});            // 2->0
+    }
+}
 
 
 
