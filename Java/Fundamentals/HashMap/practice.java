@@ -44,6 +44,7 @@ import java.util.*;
 //         }
 //     }
 // }
+
 //3. Count Frequency of Elements
 // public class practice{
 //     public static void main(String[] args){
@@ -157,7 +158,7 @@ import java.util.*;
 //     }
 // }
 
-// //1.
+//1. Nested maps
 // import java.util.*;
 
 // public class StudentMarks {
@@ -219,7 +220,7 @@ import java.util.*;
 //2
 // import java.util.*;
 
-// public class Practice {
+// public class practice {
 //     public static void main(String[] args) {
 //         Scanner sc = new Scanner(System.in);
 
@@ -262,7 +263,7 @@ import java.util.*;
 
 // import java.util.*;
 
-// public class Practice {
+// public class practice {
 //     public static void main(String[] args) {
 //         HashMap<String, Integer> map = new HashMap<>();
 
@@ -286,7 +287,6 @@ import java.util.*;
 //                 maxVotes = votes;
 //             }
 //         }
-
 //         System.out.println(winner + " = " + maxVotes);
 //     }
 // }
@@ -494,7 +494,7 @@ import java.util.*;
 //8. 
 // import java.util.*;
 
-// public class Practice {
+// public class practice {
 
 //     static HashMap<String, Integer> countByDepartment(String[][] pairs) {
 //         String[] refined_arr = new String[pairs.length];
@@ -532,7 +532,7 @@ import java.util.*;
 
 // import java.util.*;
 
-// public class Practice {
+// public class practice {
 
 //     static String monthName(int month) {
 //         HashMap<Integer, String> map = new HashMap<>();
@@ -564,7 +564,7 @@ import java.util.*;
 
 // import java.util.*;
 
-// public class Practice {
+// public class practice {
 
 //     static String encode(String str, HashMap<Character, Character> cipher) {
 //         StringBuilder sb = new StringBuilder();
@@ -594,5 +594,24 @@ import java.util.*;
 //         System.out.println(encode(str, cipher));
 //     }
 // }
+
+
+
+// public static void main(String[] args){
+//     Scanner sc = new Scanner(System.in);
+
+//     HashMap<String,Integer> map = new HashMap<>();
+
+//     int size = sc.nextInt();
+//     for(int i=0;i<size;i++){
+//         String name = sc.nextLine();
+//         int roll = sc.nextInt();
+//         map.put(name,roll);
+//     }
+//     for(String n : map.keySet()){
+//         System.out.print(map.get(n)+" ");
+//     }
+// }
+
 
 
