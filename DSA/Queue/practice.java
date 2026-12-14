@@ -1,5 +1,6 @@
-// Remove elements
+package DSA.Queue;
 
+// Remove elements
 // import java.util.*;
 
 // public class practice{
@@ -250,6 +251,7 @@
 //     public static void main(String[] args) {
 //         Queue<Integer> q = new ArrayDeque<>();
 //         Queue<Integer> temp = new ArrayDeque<>();
+//         Queue<Integer> reversed = new ArrayDeque<>();
 
 //         q.offer(10);
 //         q.offer(20);
@@ -270,19 +272,23 @@
 //             temp.offer(q.poll());
 //         }
 
-//         // Reverse temp using queues only
-//         for (int i = 0; i < k; i++) {
-//             for (int j = 0; j < k - 1; j++) {
-//                 temp.offer(temp.poll());
+//         // Reverse temp into reversed, using queues only
+//         while (!temp.isEmpty()) {
+//             int size = reversed.size();
+//             reversed.offer(temp.poll());
+
+//             // Rotate the older elements behind the new one
+//             for (int i = 0; i < size; i++) {
+//                 reversed.offer(reversed.poll());
 //             }
 //         }
 
-//         // Move reversed elements back to q
-//         while (!temp.isEmpty()) {
-//             q.offer(temp.poll());
+//         // Move reversed elements to the back of q
+//         while (!reversed.isEmpty()) {
+//             q.offer(reversed.poll());
 //         }
 
-//         // Move the remaining original elements to the front
+//         // Move the remaining n - k elements behind the reversed ones
 //         for (int i = 0; i < n - k; i++) {
 //             q.offer(q.poll());
 //         }
@@ -290,7 +296,6 @@
 //         System.out.println(q);
 //     }
 // }
-
 
 //2. Remove all occurences of an element from a queue
 
@@ -373,7 +378,7 @@
 
 // import java.util.*;
 
-// public class Practice {
+// public class practice {
 
 //     static Queue<Integer> interleave(Queue<Integer> q1, Queue<Integer> q2) {
 //         Queue<Integer> result = new LinkedList<>();
@@ -419,31 +424,22 @@
 //Reverse 1st K elements of a queue
 
 // import java.util.*;
-
 // public class practice{
 //     public static void main(String[] args){
 //         Scanner sc = new Scanner(System.in);
-
 //         Queue<Integer> q = new LinkedList<>();
-
 //         int size = sc.nextInt();
-
 //         for(int i=0;i<size;i++){
 //             q.add(sc.nextInt());
 //         }
-
 //         int k = sc.nextInt();
-
 //         Queue<Integer> res_q = new LinkedList<>();
-
 //         for(int i=k;i>0;i--){
 //             res_q.add(q.poll());
 //         }
-
 //         for(int i=k;i<=size;i++){
 //             res_q.add(q.poll());
 //         }
-
 //         System.out.println(res_q);
 //     }
 // }
@@ -511,3 +507,16 @@
 // }
 
 //
+// import java.util.*;
+
+// public class practice{
+//        public static void main(String[] args){
+       
+//        Queue<Integer> q = new LinkedList<>();
+
+//        q.offer(10);
+//        q.offer(20);
+//        q.offer(30);
+//        System.out.println("1. offer(): " + q);
+//        }
+// }
