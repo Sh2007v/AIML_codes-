@@ -1,3 +1,5 @@
+package DSA.PriorityQueue;
+
 // import java.util.*;
 
 // public class Practice{
@@ -46,7 +48,7 @@
 //     }
 // }
 
-
+// 
 // import java.util.*;
 // import java.util.stream.*;
 
@@ -245,24 +247,24 @@ import java.util.*;
 // Example: [5, 3, 8, 1, 4] → 5 3 3 1 1
 // Practice: add, peek
 
-import java.util.*;
+// import java.util.*;
 
-public class Practice {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+// public class Practice {
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
 
-        PriorityQueue<Integer> pq = new PriorityQueue<>();
-        ArrayList<Integer> res_list = new ArrayList<>();
+//         PriorityQueue<Integer> pq = new PriorityQueue<>();
+//         ArrayList<Integer> res_list = new ArrayList<>();
 
-        int n = Integer.parseInt(sc.nextLine());
+//         int n = Integer.parseInt(sc.nextLine());
 
-        for (int i = 0; i < n; i++) {
-            int num = Integer.parseInt(sc.nextLine());
+//         for (int i = 0; i < n; i++) {
+//             int num = Integer.parseInt(sc.nextLine());
 
-            pq.add(num);                 // the new number arrives
-            res_list.add(pq.peek());     // the smallest so far is on top
-        }
+//             pq.add(num);                 // the new number arrives
+//             res_list.add(pq.peek());     // the smallest so far is on top
+//         }
 
-        System.out.println(res_list);
-    }
-}
+//         System.out.println(res_list);
+//     }
+// }
