@@ -181,7 +181,7 @@
 //         System.out.println(Arrays.toString(alternateEnds(a)));  // [1, 5, 2, 4, 3]
 //         System.out.println(Arrays.toString(alternateEnds(b)));  // [10, 40, 20, 30]
 //     }
-//}
+// }
 
 //5. Rotate dq towrds left by k positions
 // import java.util.*;
@@ -303,7 +303,7 @@
 
 // import java.util.*;
 
-// public class Practice {
+// public class practice {
 
 //     static Deque<Integer> reverseFirstK(Deque<Integer> dq, int k) {
 //         k = Math.min(k, dq.size());        // safety if k is bigger than the deque
