@@ -1,4 +1,4 @@
-package DSA.PriorityQueue;
+package DSA.PriorityQueue ;
 
 // import java.util.*;
 
