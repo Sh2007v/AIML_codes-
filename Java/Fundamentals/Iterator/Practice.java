@@ -1,4 +1,4 @@
-// package AIML_codes-.Java.Fundamentals.Iterator;
+ package Java.Fundamentals.Iterator;
 
 import java.util.*;
 
