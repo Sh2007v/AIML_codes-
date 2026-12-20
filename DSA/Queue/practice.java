@@ -376,49 +376,49 @@ package DSA.Queue;
 
 // Interleave two queues
 
-// import java.util.*;
+import java.util.*;
 
-// public class practice {
+public class practice {
 
-//     static Queue<Integer> interleave(Queue<Integer> q1, Queue<Integer> q2) {
-//         Queue<Integer> result = new LinkedList<>();
+    static Queue<Integer> interleave(Queue<Integer> q1, Queue<Integer> q2) {
+        Queue<Integer> result = new LinkedList<>();
 
-//         // Step 1: take one from each queue alternately
-//         while (!q1.isEmpty() && !q2.isEmpty()) {
-//             result.add(q1.poll());
-//             result.add(q2.poll());
-//         }
+        // Step 1: take one from each queue alternately
+        while (!q1.isEmpty() && !q2.isEmpty()) {
+            result.add(q1.poll());
+            result.add(q2.poll());
+        }
 
-//         // Step 2: one queue may still have elements, so add the leftovers
-//         while (!q1.isEmpty()) {
-//             result.add(q1.poll());
-//         }
-//         while (!q2.isEmpty()) {
-//             result.add(q2.poll());
-//         }
+        // Step 2: one queue may still have elements, so add the leftovers
+        while (!q1.isEmpty()) {
+            result.add(q1.poll());
+        }
+        while (!q2.isEmpty()) {
+            result.add(q2.poll());
+        }
 
-//         return result;
-//     }
+        return result;
+    }
 
-//     public static void main(String[] args) {
-//         Scanner sc = new Scanner(System.in);
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
-//         Queue<Integer> q1 = new LinkedList<>();
-//         Queue<Integer> q2 = new LinkedList<>();
+        Queue<Integer> q1 = new LinkedList<>();
+        Queue<Integer> q2 = new LinkedList<>();
 
-//         int n = Integer.parseInt(sc.nextLine());
-//         for (int i = 0; i < n; i++) {
-//             q1.add(Integer.parseInt(sc.nextLine()));
-//         }
+        int n = Integer.parseInt(sc.nextLine());
+        for (int i = 0; i < n; i++) {
+            q1.add(Integer.parseInt(sc.nextLine()));
+        }
 
-//         int m = Integer.parseInt(sc.nextLine());
-//         for (int i = 0; i < m; i++) {
-//             q2.add(Integer.parseInt(sc.nextLine()));
-//         }
+        int m = Integer.parseInt(sc.nextLine());
+        for (int i = 0; i < m; i++) {
+            q2.add(Integer.parseInt(sc.nextLine()));
+        }
 
-//         System.out.println(interleave(q1, q2));
-//     }
-// }
+        System.out.println(interleave(q1, q2));
+    }
+}
 
 
 //Reverse 1st K elements of a queue
